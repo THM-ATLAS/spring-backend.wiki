@@ -20,7 +20,6 @@ Für Nutzer, die sich nicht mit der THM-Nutzerkennung anmelden können / wollen.
 
 Manuel registrierenden Usern wird die Rolle Guest zugewiesen
 
-### Lokal 
 Können in Modulen nur Public / Öffentliche Aufgaben sehen
 
 ## Student ID = 2
@@ -34,7 +33,9 @@ Rolle Guest wird Studenten beim ersten Anmelden zugeswiesen
 können sich in Modulen einschreiben um private Aufgaben sehen zu können
 
 ### Lokal
-Unabhängig von Globaler Rolle wird jedem der sich in ein Modul einschreibt die Rolle Student zugewiesen
+Unabhängig von Globaler Rolle wird jedem der in ein Modul zugewiesen wird die Rolle Student zugewiesen
+
+Kann Abgaben zu Aufgaben erstellen
 
 
 ## Tutor ID = 3
@@ -42,6 +43,8 @@ Unabhängig von Globaler Rolle wird jedem der sich in ein Modul einschreibt die 
 Rolle kann von Teacher des Moduls Studenten zugewiesen werden
 
 Rolle kann von Teacher des Moduls entfernt werden
+
+Rechte im Modul hängen von den Moduleinstellungen ab
 
 ## Teacher ID = 4
 ### Global
@@ -51,9 +54,14 @@ Anmeldung erfolgt über LDAP mit Nutzerkennung und gleichem Passwort wie die THM
 
 Rolle wird beim ersten Anmelden zugeswiesen
 
+Kann Module erstellen
+
+
 ### Lokal
-Rolle kann von Teacher des Moduls Studenten zugewiesen werden
+Rolle kann von Teacher des Moduls den lokalen Studenten oder Tutoren zugewiesen werden
 Rolle kann von Admin entfernt werden 
+Kann Moduleinstellungen bearbeiten 
+Kann Aufgaben in Modulen erstellen
 
 ## Admin ID = 5
 ### Global (ONLY)
