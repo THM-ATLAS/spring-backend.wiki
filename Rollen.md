@@ -1,11 +1,11 @@
 # Rollen 
 ## Rollentypen 
-### Globale Rolle
+### Globale Rollen
 Rollen die einem User auf der Ganzen Seite zugeordnet sind
 
 Einem User können mehrere Rollen zugewiesen werden
 
-### Lokale Rolle
+### Lokale Rollen
 Rollen, die einem User und einem Modul zugeodnet sind
 
 In einem Modul kann ein User nur eine Rolle haben
@@ -30,7 +30,7 @@ Anmeldung erfolgt über LDAP mit Nutzerkennung und gleichem Passwort wie die THM
 
 Rolle Guest wird Studenten beim ersten Anmelden zugeswiesen 
 
-können sich in Modulen einschreiben um private Aufgaben sehen zu können
+Können sich in Modulen einschreiben um private Aufgaben sehen zu können
 
 ### Lokal
 Unabhängig von Globaler Rolle wird jedem der in ein Modul zugewiesen wird die Rolle Student zugewiesen
