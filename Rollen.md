@@ -69,6 +69,6 @@ Rolle kann über Datenbank oder von anderem Admin zu Usern hinzugefügt werden
 
 Kann anderen Usern Globale Rollen Hinzufürgen 
 
-Hat in jedem Modul die gleichen Rechte wie Lokale Rolle Teacher
+Kann allen Modulen beitreten und Moduleinstellungen bearbeiten
 
 
