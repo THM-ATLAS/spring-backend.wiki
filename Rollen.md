@@ -65,7 +65,7 @@ Kann Aufgaben in Modulen erstellen
 
 ## Admin ID = 5
 ### Global (ONLY)
-Kann über Datenbank oder von anderem Admin zu User Hinzugefügt werden
+Rolle kann über Datenbank oder von anderem Admin zu Usern hinzugefügt werden
 
 Kann anderen Usern Globale Rollen Hinzufürgen 
 
