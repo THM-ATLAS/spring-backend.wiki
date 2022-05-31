@@ -18,7 +18,7 @@ User sollen sich später noch selbst enschreiben können, wie in Moodle je nach 
 ### Global 
 Für Nutzer, die sich nicht mit der THM-Nutzerkennung anmelden können / wollen.
 
-Manuel registrierenden Usern wird die Rolle Guest zugewiesen
+Manuell registrierten Usern wird die Rolle Guest zugewiesen
 
 Können in Modulen nur Public / Öffentliche Aufgaben sehen
 
@@ -28,12 +28,12 @@ Für Studierende der THM.
 
 Anmeldung erfolgt über LDAP mit Nutzerkennung und gleichem Passwort wie die THM-Mail
 
-Rolle Guest wird Studenten beim ersten Anmelden zugeswiesen 
+Rolle Student wird Studenten beim ersten Anmelden zugeswiesen 
 
-Können sich in Modulen einschreiben um private Aufgaben sehen zu können
+Können sich in Modulen einschreiben, um private Aufgaben sehen zu können
 
-### Lokal
-Unabhängig von Globaler Rolle wird jedem der in ein Modul zugewiesen wird die Rolle Student zugewiesen
+### Modul
+Unabhängig von Globaler Rolle wird jedem, der in ein Modul zugewiesen wird die Rolle Student zugewiesen
 
 Kann Abgaben zu Aufgaben erstellen
 
@@ -57,7 +57,7 @@ Rolle wird beim ersten Anmelden zugeswiesen
 Kann Module erstellen
 
 
-### Lokal
+### Modul
 Rolle kann von Teacher des Moduls den lokalen Studenten oder Tutoren zugewiesen werden
 Rolle kann von Admin entfernt werden 
 Kann Moduleinstellungen bearbeiten 
