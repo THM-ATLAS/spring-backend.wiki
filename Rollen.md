@@ -6,13 +6,13 @@ Rollen die einem User auf der Ganzen Seite zugeordnet sind
 Einem User können mehrere Rollen zugewiesen werden
 
 ### Lokale Rollen
-Rollen, die einem User und einem Modul zugeodnet sind
+Rollen, die einem User und einem Modul zugeordnet sind
 
 In einem Modul kann ein User nur eine Rolle haben
 
 User können einem Modul momentan nur von Teachern des Moduls hinzugefügt werden
 
-User sollen sich später noch selbst enschreiben können, wie in Moodle je nach Moduleintstellung auch mit passwort
+User sollen sich später noch selbst einschreiben können, wie in Moodle je nach Moduleinsttellung auch mit Passwort
 
 ## Guest ID = 1
 ### Global 
@@ -28,12 +28,12 @@ Für Studierende der THM.
 
 Anmeldung erfolgt über LDAP mit Nutzerkennung und gleichem Passwort wie die THM-Mail
 
-Rolle Student wird Studenten beim ersten Anmelden zugeswiesen 
+Rolle Student wird Studenten beim ersten Anmelden zugewiesen 
 
-Können sich in Modulen einschreiben, um private Aufgaben sehen zu können
+Können sich in Module einschreiben, um private Aufgaben sehen zu können
 
 ### Modul
-Unabhängig von Globaler Rolle wird jedem, der in ein Modul zugewiesen wird die Rolle Student zugewiesen
+Unabhängig von globaler Rolle wird jedem, der in ein Modul zugewiesen wird die Rolle Student zugewiesen
 
 Kann Abgaben zu Aufgaben erstellen
 
@@ -52,7 +52,7 @@ Für Dozenten der THM.
 
 Anmeldung erfolgt über LDAP mit Nutzerkennung und gleichem Passwort wie die THM-Mail
 
-Rolle wird beim ersten Anmelden zugeswiesen
+Rolle wird beim ersten Anmelden zugewiesen
 
 Kann Module erstellen
 
@@ -67,7 +67,7 @@ Kann Aufgaben in Modulen erstellen
 ### Global (ONLY)
 Rolle kann über Datenbank oder von anderem Admin zu Usern hinzugefügt werden
 
-Kann anderen Usern Globale Rollen Hinzufürgen 
+Kann anderen Usern Globale Rollen hinzufügen 
 
 Kann allen Modulen beitreten und Moduleinstellungen bearbeiten
 
