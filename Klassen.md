@@ -2,6 +2,7 @@
 # AtlasUser
 # Exercise
 # ExerciseRet
+# ExerciseType
 # ModuleUser
 # Rating
 # Role
