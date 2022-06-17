@@ -27,8 +27,8 @@ In den Argumenten der Funktion kann man mit der Annotation `@RequestBody` den bo
 Um überprüfen zu können welche Rechte der Nutzer hat der gerade eine Request gesendet hat muss in jeder Funktion der principal / user übergeben werden, dies erfolgt über die Annotation `@AuthenticationPrincipal`. 
 
 ## API Documentation 
-In den RestControllern wird außerdem die Swagger API Documentation angepasst.
-### Responses 
+In den RestControllern wird außerdem die [[Swagger API Documentation|API Documentation]] für die einzelnen Routen angepasst.
+
 
 
 
