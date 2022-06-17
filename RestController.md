@@ -1,7 +1,7 @@
 
 # Erstellen 
 Ein RestController ist eine Klasse welche mit der Annotation `@RestController` angegeben wird.
-RestControllern wird ein [[Service|Services]] übergeben welcher sich um die Verarbeitung der Daten befasst.
+RestControllern wird ein [[Service|Services]] übergeben, welcher sich um die Verarbeitung der Daten befasst.
 
 
 # Path
@@ -9,7 +9,7 @@ RestControllern wird ein [[Service|Services]] übergeben welcher sich um die Ver
 
 # Mapping 
 In unseren RestControllern Mappen wir unsere Restful API.
-Allen RestControllern wir die Annotation `@RequestMapping("/api/")` zugewiesen.
+Allen RestControllern wird die Annotation `@RequestMapping("/api/")` zugewiesen.
 
 Für jede unsere Hauptrouten erstellen wir einen Controller, welcher sich mit dieser Route befasst.
 
@@ -25,10 +25,10 @@ In den Funktionen werden die Daten der Request an die [[Services|Services]] weit
 In den Argumenten der Funktion kann man mit der Annotation `@RequestBody` den body der Request übergeben und mit `@PathVariable` die Pfadvariable übergeben.
 
 ## Security 
-Um überprüfen zu können welche Rechte der Nutzer hat der gerade eine Request gesendet hat muss in jeder Funktion der principal / user übergeben werden, dies erfolgt über die Annotation `@AuthenticationPrincipal`. 
+Um überprüfen zu können, welche Rechte der Nutzer hat, der gerade eine Request gesendet hat, muss in jeder Funktion der principal / user übergeben werden, dies erfolgt über die Annotation `@AuthenticationPrincipal user : AtlasUser`. 
 
 # API Documentation 
-In den RestControllern wird außerdem die Swagger [[API Documentation|API Documentation]] für die einzelnen Routen angepasst.
+In den RestControllern wird außerdem die [[API Documentation|API Documentation]] für die einzelnen Routen angepasst.
 
 # Unsere RestController
 
@@ -40,17 +40,17 @@ Der ExerciseController befasst sich mit den [[Aufgaben|Klassen#Exercise]] und [[
 
 ### Augaben
 Es können Aufgaben zurückgegeben, erstellt, bearbeitet und gelöscht werden:
-* `GET /exercises` gibt alle Aufgaben aus.
-* `GET /exercises/{exerciseID}` gibt die Aufgabe mit ID aus.
-* `GET /exercises/user/{userID}` gibt alle Aufgaben auf die ein User Zugriff hat aus.
-* `GET /exercises/module/{modID}` gibt alle Aufgaben aus die einem Modul angehören.
+* `GET /exercises` gibt alle Aufgaben zurück.
+* `GET /exercises/{exerciseID}` gibt die Aufgabe mit ID rurück.
+* `GET /exercises/user/{userID}` gibt alle Aufgaben auf die ein User Zugriff hat zurück.
+* `GET /exercises/module/{modID}` gibt alle Aufgaben zurück die einem Modul angehören.
 * `POST /exercises` erstellt die Aufgabe aus dem Requestbody.
 * `PUT /exercises` bearbeitet die Aufgabe im Requestbody.
 * `DELETE /exercises/{exerciseID}` löscht aufgaben mit ID.
 
 ### Aufgaben-Typen
 Es können Aufgabentypen angefragt werden:
-* `GET /exercises/types` gibt alle Typen von Ausgaben aus 
+* `GET /exercises/types` gibt alle Typen von Ausgaben zurück 
 
 ## ModuleController
 Der ModuleController befasst sich mit [[Modulen|Klassen#AtlasModule]] und [[Modulmitgliedschaften|Klassen#ModuleUser]].
@@ -59,10 +59,10 @@ Der ModuleController befasst sich mit [[Modulen|Klassen#AtlasModule]] und [[Modu
 [[src/main/kotlin/com/example/atlasbackend/controller/ModuleController.kt|https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/ModuleController.kt]]
 ### Module
 Es können Module zurückgegeben, erstellt, bearbeitet und gelöscht werden:
-* `GET /modules` gibt alle Module aus.
-* `GET /modules/{moduleID}` gibt Modul mit angefragter ID aus.
+* `GET /modules` gibt alle Module zurück.
+* `GET /modules/{moduleID}` gibt Modul mit angefragter ID zurück.
 * `POST /modules` erstellt das Modul aus dem Requestbody.
-* `PUT /modules` bearbeitet das Modul aus dem Requestbody.
+* `PUT /modules` bearbeitet das Modul in dem Requestbody.
 * `DELETE /modules/{moduleID}` löscht Modul mit ID.
 
 ### Modulmitgliedschaften 
