@@ -1,0 +1,10 @@
+# AtlasModule
+# AtlasUser
+# Exercise
+# ExerciseRet
+# ModuleUser
+# Rating
+# Role
+# Submission
+# Tag
+# UserSettings
