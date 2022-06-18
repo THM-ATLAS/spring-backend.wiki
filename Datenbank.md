@@ -1,3 +1,9 @@
+# Übersicht
+adminer 4.8.1 
+https://www.adminer.org/
+
+Version PostgreSQL: 14.3 (Debian 14.3-1.pgdg110+1) mit PHP-Erweiterung PDO_PgSQL
+
 # Modell
 
 # Tabellen
