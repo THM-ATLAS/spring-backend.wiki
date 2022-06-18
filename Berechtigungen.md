@@ -25,4 +25,22 @@
 | DELETE /modules/users/{moduleID}/{userID} |
 | DELETE /modules/users/{moduleID} |
 | Ratings |
-| 
+| GET /ratings/exercises/{exerciseID} |
+| GET /ratings/users/{userID} |
+| GET /ratings/{ratingID} |
+| PUT /ratings |
+| POST /ratings |
+| DELETE /ratings/{ratingID} |
+| Roles |
+| GET /roles |
+| Settings |
+| GET /settings/{userID} |
+| PUT /settings |
+| Submissions |
+|  |
+|  |
+|  |
+|  |
+|  |
+v
+
