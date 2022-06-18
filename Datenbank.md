@@ -5,10 +5,13 @@ https://www.adminer.org/
 Version PostgreSQL: 14.3 (Debian 14.3-1.pgdg110+1) mit PHP-Erweiterung PDO_PgSQL
 
 # Modell
-
+## von Adminer automatisch erstelltes Schema:
+![Adminer_Schema](https://user-images.githubusercontent.com/85076772/174447987-c622706a-81ce-4367-b5c5-4abd1a03998e.png)
 # Tabellen
 ## exercise
 ### Struktur
+
+
 
 | Spalte      | Typ                                                             | Kommentar|
 | ----------- | --------------------------------------------------------------- | -------- |
