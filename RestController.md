@@ -137,7 +137,7 @@ Es können Tags zurückgegeben, erstellt, bearbeitet und gelöscht werden:
 * `GET /tags` gibt alle Tags zurück.
 * `GET /exercises/{exerciseID}/tags` gibt alle Tags einer Aufgabe zurück.
 * `PUT /tags` bearbeitet Tag in Requestbody.
-* `POST /tasg` erstell Tag aus Requestbody.
+* `POST /tags` erstell Tag aus Requestbody.
 * `POST /exercises/{exerciseID}/{tagID}` fügt Tag einer Aufgabe hinzu.
 * `Delete /tags/{tagID}` löscht Tag mit ID.
 * `DELETE /exercises/{exerciseID}/{tagID}` entfernt Tag von Aufgabe
