@@ -70,7 +70,7 @@ Er enthält die Variablen:
 * `email :String` die E-Mail des Nutzers.
 
 ## Rating
-Rating ist die Bewertung einer Aufgabe, wie sie in der Datenbank als[[user_exercise_rating|Datenbank#user_exercise_rating]] zu finden ist und mit `@Table("user_exercise_rating")` gekennzeichnet.
+Rating ist die Bewertung einer Aufgabe, wie sie in der Datenbank als [[user_exercise_rating|Datenbank#user_exercise_rating]] zu finden ist und mit `@Table("user_exercise_rating")` gekennzeichnet.
 
 Es enthält die Variablen:
 * `rating_id :Int` Einzigartige ID. Es handelt sich um den Primärschlüssel und ist mit `@Id` gekennzeichnet.
@@ -79,14 +79,14 @@ Es enthält die Variablen:
 * `value :int` der Wert der Bewertung.
 
 ## Role
-Role ist die Rolle die einem User zugewiesen werden kann, wie sie in der Datenbank als[[role|Datenbank#role]] zu finden ist und mit `@Table("role")` gekennzeichnet.
+Role ist die Rolle die einem User zugewiesen werden kann, wie sie in der Datenbank als [[role|Datenbank#role]] zu finden ist und mit `@Table("role")` gekennzeichnet.
 
 Sie enthält die Variablen:
 * `role_id :Int` Einzigartige ID. Es handelt sich um den Primärschlüssel und ist mit `@Id` gekennzeichnet.
 * `name :String` Name der Rolle.
 
 ## Submission
-Submission ist die Abgabe eines Users zu einer Aufgabe, wie sie in der Datenbank als[[user_exercise_submission|Datenbank#user_exercise_submission]] zu finden ist und mit `@Table("user_exercise_submission")` gekennzeichnet.
+Submission ist die Abgabe eines Users zu einer Aufgabe, wie sie in der Datenbank als [[user_exercise_submission|Datenbank#user_exercise_submission]] zu finden ist und mit `@Table("user_exercise_submission")` gekennzeichnet.
 
 Sie enthält die variablen:
 * `submission_id :Int` Einzigartige ID. Es handelt sich um den Primärschlüssel und ist mit `@Id` gekennzeichnet.
@@ -99,14 +99,14 @@ Sie enthält die variablen:
 * `comment :String` ein Kommentar zur Benotung der Abgabe 
  
 ## Tag
-Tag ist der Aufgabentag, wie er in der Datenbank als[[tag|Datenbank#tag]] zu finden ist und mit `@Table("tag")` gekennzeichnet.
+Tag ist der Aufgabentag, wie er in der Datenbank als [[tag|Datenbank#tag]] zu finden ist und mit `@Table("tag")` gekennzeichnet.
 
 Er enthält die Variablen:
 * `tag_id :Int` Einzigartige ID. Es handelt sich um den Primärschlüssel und ist mit `@Id` gekennzeichnet.
 * `name :String` Name des Tags
 
 ## UserSettings
-UserSettings sind die Einstellungen die Ein User vornehmen kann, wie sie in der Datenbank als[[user_settings|Datenbank#user_settings]] zu finden ist und mit `@Table("user_settings")` gekennzeichnet.
+UserSettings sind die Einstellungen die Ein User vornehmen kann, wie sie in der Datenbank als [[user_settings|Datenbank#user_settings]] zu finden ist und mit `@Table("user_settings")` gekennzeichnet.
 
 Sie enthalten die Variablen:
 * `user_id :Int` Einzigartige ID. Es handelt sich um den Primärschlüssel und ist mit `@Id` gekennzeichnet. Die ID des Users zu dem die Einstellungen gehören.
