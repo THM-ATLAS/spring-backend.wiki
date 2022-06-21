@@ -182,3 +182,15 @@ Version PostgreSQL: 14.3 (Debian 14.3-1.pgdg110+1) mit PHP-Erweiterung PDO_PgSQL
 | Ursprung | Ziel          | ON DELETE | ON UPDATE |
 | -------- | --------------| --------- | --------- |
 | user_id  | user(user_id) | CASCADE   | CASCADE   |
+
+## user_notification
+### Struktur
+| Spalte          | Typ               | Kommentar|
+| --------------- | ----------------- | -------- |
+| notification_id | integer           |
+| user_id         | integer           |
+| read            | boolean           |
+| type            | character varying | 
+| submission_id   | integer *NULL*    |
+| exercise_id     | integer *NULL*    |
+
