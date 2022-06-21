@@ -2,11 +2,11 @@
 Die ApiError Klasse bietet das Grundgerüst für einen Error
 
 Klassenvariablen
-`timestamp` Zeit zu der Error aufgetreten ist
-code Error Code
-status Errorstatus
-errors Error der geworfen wird
-message Beschreibung warum Fehler aufgetreten ist
+* `timestamp` Zeit zu der Error aufgetreten ist
+* `code` Error Code
+* `status` Errorstatus
+* `errors` Error der geworfen wird
+* `message` Beschreibung warum Fehler aufgetreten ist
 
 
 # Exceptions.kt
