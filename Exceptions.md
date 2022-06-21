@@ -91,8 +91,12 @@ Der GlobalExceptionHandler implementiert die Error Objekte aus [Exceptions.kt](h
 
 ## Aufbau einer Exception
 `@ExceptionHandler(value = [_<ExceptionObjekt>_::class])
+
     fun exception(exception: _<ExceptionObjekt>_): ResponseEntity<ApiError> {
+
         val err = ApiError(_<Statuscode>_, HttpStatus._<Status>_, "_<ExceptionObjekt>_", "_<Nachricht>_")
+
         return ResponseEntity<ApiError>(err, HttpStatus._<Statuscode>_)
+
     }`
 
