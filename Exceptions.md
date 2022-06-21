@@ -1,4 +1,14 @@
 # ApiError
+Die ApiError Klasse bietet das Grundgerüst für einen Error
+
+Klassenvariablen
+`timestamp` Zeit zu der Error aufgetreten ist
+code Error Code
+status Errorstatus
+errors Error der geworfen wird
+message Beschreibung warum Fehler aufgetreten ist
+
+
 # Exceptions.kt
 Liste aller Exceptions mit kurzer Beschreibung sortiert nach Statuscodes
 
