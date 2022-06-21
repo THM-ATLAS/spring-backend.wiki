@@ -1,7 +1,7 @@
 # ApiError
 Die ApiError Klasse bietet das Grundgerüst für einen Error
 
-Klassenvariablen
+### Klassenvariablen
 * `timestamp` Zeit zu der Error aufgetreten ist
 * `code` Error Code
 * `status` Errorstatus
