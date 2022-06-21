@@ -24,7 +24,7 @@ Um Parameter an die Query weiterzugeben, muss man in den Funktionsargumenten die
 
 
 ## ExerciseTypeRepository
-###Pfad
+### Pfad
 [[src/main/kotlin/com/example/atlasbackend/repository/ExerciseTypeRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/ExerciseTypeRepository.kt]]
 
 ### Funktionen
