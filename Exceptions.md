@@ -23,18 +23,19 @@ Liste aller Exceptions mit kurzer Beschreibung sortiert nach Statuscodes
 
 `InvalidParameterLengthException` One/multiple requested/posted parameters are too long/short
 
-`Invalid<Class>IDException` Invalid ID when creating (Must be zero)
+`Invalid<Class>IDException` Invalid ID when creating <Class> (Must be zero)
 
 
 ### [401] Unauthorized
 `InvalidCredentialsException` Invalid Credentials when trying to log in
 
+
 ### [403] Forbidden
 `AccessDeniedException` User not allowed to view this page
 
-`NoPermissionToDelete<Class>Exception` User is not allowed to delete this
+`NoPermissionToDelete<Class>Exception` User is not allowed to delete this <Class>
 
-`NoPermissionToEdit<Class>Exception` User is not allowed to edit this
+`NoPermissionToEdit<Class>Exception` User is not allowed to edit this <Class>
 
 `NoPermissionToModifyTagsException` User is not allowed to create/edit/delete tags
 
@@ -59,6 +60,27 @@ Liste aller Exceptions mit kurzer Beschreibung sortiert nach Statuscodes
 `NoAccessToExerciseException` User doesn't have access to exercise
 
 `UserNeedsToSubmitBeforeRatingException` User didn't enter Submission for this Exercise, can't rate exercise
+
+
+### [404] Not Found
+`PageNotFoundException` Accessed Page doesn't exist
+
+`<Class>NotFoundException` <Class> ID doesn't exist
+
+
+### [422] Unprocessable Entity
+`UnprocessableEntityException` Entity couldn't be processed
+
+`UserAlreadyExistsException` Username already exists in the database
+
+
+## [5xx] Server Errors
+
+### [500] Internal Server Error
+
+`InternalServerError` Unexpected Server Error
+
+`NotYetImplementedException` Method not implemented yet
 
 
 # GlobalExceptionhandler
