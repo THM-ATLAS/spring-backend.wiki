@@ -87,7 +87,7 @@ Liste aller Exceptions mit kurzer Beschreibung sortiert nach Statuscodes
 
 # GlobalExceptionhandler
 
-Der GlobalExceptionHandler implementiert die Error Objekte aus [Exceptions.kt](https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/exception/Exceptions.kt) mit hilfe der [ApiError](https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/exception/ApiError.kt) Klasse
+Der [GlobalExceptionHandler](https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/exception/GlobalExceptionHandler.kt) implementiert die Error Objekte aus [Exceptions.kt](https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/exception/Exceptions.kt) mit hilfe der [ApiError](https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/exception/ApiError.kt) Klasse
 
 ## Aufbau einer Exception
 ```
