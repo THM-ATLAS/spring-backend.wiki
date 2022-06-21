@@ -189,6 +189,8 @@ Version PostgreSQL: 14.3 (Debian 14.3-1.pgdg110+1) mit PHP-Erweiterung PDO_PgSQL
 | --------------- | ----------------- | -------- |
 | notification_id | integer           |
 | user_id         | integer           |
+| title           | character varying |
+| content         | character varying |
 | read            | boolean           |
 | type            | character varying | 
 | submission_id   | integer *NULL*    |
