@@ -1,6 +1,7 @@
 # ApiError
 # Exceptions.kt
 Liste aller Exceptions mit kurzer Beschreibung sortiert nach Statuscodes
+
 [[src/main/kotlin/com/example/atlasbackend/classes|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/exception/Exceptions.kt]]
 
 ## [4xx] Client Errors
