@@ -13,24 +13,42 @@ Liste aller Exceptions mit kurzer Beschreibung sortiert nach Statuscodes
 
 `InvalidParameterLengthException` One/multiple requested/posted parameters are too long/short
 
-
-`InvalidExerciseIDException` Invalid Exercise ID when creating exercise
-
-`InvalidModuleIDException` Invalid Module ID when creating module
-
-`InvalidUserIDException` Invalid User ID when creating user
-
-`InvalidSubmissionIDException` Invalid Submission ID when creating submission
-
-`InvalidRatingIDException` Invalid Rating ID when creating rating
-
-`InvalidTagIDException` Invalid Tag ID when creating tag
-
-`InvalidRoleIDException` Invalid Role ID when assigning role
+`Invalid<Class>IDException` Invalid ID when creating (Must be zero)
 
 
 ### [401] Unauthorized
 `InvalidCredentialsException` Invalid Credentials when trying to log in
+
+### [403] Forbidden
+`AccessDeniedException` User not allowed to view this page
+
+`NoPermissionToDelete<Class>Exception` User is not allowed to delete this
+
+`NoPermissionToEdit<Class>Exception` User is not allowed to edit this
+
+`NoPermissionToModifyTagsException` User is not allowed to create/edit/delete tags
+
+`NoPermissionToModifyExerciseTagsException` User is not allowed to assign/remove tags for this exercise
+
+`NoPermissionToModifyUserRolesException` User is not allowed to assign/remove roles of a user
+
+`NoPermissionToModifyMultipleUsersException` User is not allowed to add/remove multiple users at once
+
+`NoPermissionToModifyAdminException` User is not allowed to modify admins (no one is)
+
+`NoPermissionToAddUserToModuleException` User is not allowed to add this user to module
+
+`NoPermissionToRemoveUserFromModuleException` User is not allowed to remove this user from module
+
+`UserCannotBeAddedToModuleException` User is not allowed to be added to modules
+
+`UserNotInModuleException` User can't be found in module
+
+`SubmissionAfterDeadlineException` Submission was too late
+
+`NoAccessToExerciseException` User doesn't have access to exercise
+
+`UserNeedsToSubmitBeforeRatingException` User didn't enter Submission for this Exercise, can't rate exercise
 
 
 # GlobalExceptionhandler
