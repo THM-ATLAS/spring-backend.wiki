@@ -7,7 +7,14 @@ Diese Klasse gilt ausschließlich dazu, mit den Daten aus der JSON weiter arbeit
 # LDAPAuthenticationManager
 Der LDAPAuthenticationManager ist für die eigentliche Durchführung der Authentifizierung zuständig. Er implementiert das interface `AuthenticationManager`, welches die Methode `authenticate` implementiert haben möchte. Diese Methode nimmt eine `Authentication` entgegen (in unserem Fall das `UsernamePasswordAuthenticationToken`) und gibt eine Authentication wieder zurück (In unsrem Fall eine `AtlasAuthentication`). Diese Methode prüft Benutzernamen und Passwort, und setzt das Feld `authenticated` in der Authentication auf `true`, wenn alles passt. Im unserem Fall holt die Methode sich Benutzernamen und Passwort aus dem `UsernamePasswordAuthenticationToken` und versucht dann zunächst eine Authentifizierung mit dem THM LDAP. Wenn das nicht möglich ist, wird eine Authentifizierung mit unserer Datenbank probiert. Funktioniert beides nicht, wird eine `InvalidCredentialsException` geworfen. War die Authentifizierung erfolgreich, werden die `UserDetails` aus der Datenbank bzw. dem LDAP geholt und aktualisiert. Danach wird eine neue `AtlasAuthentication` mit dem entsprechenden Nutzer erstellt und `authenticated` auf true gesetzt.
 
-//TODO: Fabi, einmal LDAP erklären pls (einfach eimal die Hilfsmethoden durchgehen und erklären was die so machen)
+## initLdap()
+Die Methode initLdap() initialisiert eine Verbindung mit dem LDAP Server der THM. Zurückgegeben wird eine LdapTemplate die bereits mit der URL und dem root Verzeichnis des Servers ausgestattet ist. Mit dieser Template können sowohl Nutzer authentifiziert werden als auch Nutzerdaten aus dem LDAP zur Verwendung in der Datenbank abgerufen werden.
+
+## findUserDn()
+Die Anmeldung via LDAP ist nur mit dem vollständigen Distinguished-Name (DN) des Nutzers möglich. Der DN ist der vollständige Pfad vom Root-Verzeichnis des Servers zum Speicherort des Nutzers. Da die meisten Nutzer ihren DN nicht kennen und er nicht aus dem Nutzernamen ableitbar ist muss im LDAP nach dem Nutzer gesucht werden. findUserDn() verwendet dazu den Nutzernamen (uid) des Nutzers und sucht ausgehend von Root nach allen Objekten die der Klasse "gifb-person" zugeordnet sind und deren uid mit dem des Nutzers übereinstimmt. Zurückgegeben wird der vollständige DN des Nutzers
+
+## getUserProperties()
+Die Methode getUserProperties() sucht genau wie findUserDn() von Root ausgehend nach dem Nutzer, gibt jedoch nicht dessen DN zurück sondern alle Attribute die für den AtlasUser wichtig sind. Das sind der vollständige Name und die E-Mail.
 
 # Atlas Authentication
 
