@@ -32,13 +32,16 @@ In den RestControllern wird außerdem die [[API Documentation|API Documentation]
 
 # Unsere RestController
 
+## FrontendController
+Der FrontendController sorgt dafür, dass Requests, zu denen kein anderer RESTController existiert, ans Frontend weitergeleitet werden:
+
 ## ExerciseController
 Der ExerciseController befasst sich mit den [[Aufgaben|Klassen#Exercise]] und [[Aufgabentypen|Klassen#ExerciseType]].
 
 ### Path
 [[src/main/kotlin/com/example/atlasbackend/controller/ExerciseController.kt|https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/ExerciseController.kt]]
 
-### Augaben
+### Aufgaben
 Es können Aufgaben zurückgegeben, erstellt, bearbeitet und gelöscht werden:
 * `GET /exercises` gibt alle Aufgaben zurück.
 * `GET /exercises/{exerciseID}` gibt die Aufgabe mit ID rurück.
