@@ -14,7 +14,7 @@ User können einem Modul momentan nur von Teachern des Moduls hinzugefügt werde
 
 User sollen sich später noch selbst einschreiben können, wie in Moodle je nach Moduleinsttellung auch mit Passwort
 
-# Guest ID = 1
+# Guest ID = 5
 
 ## Global 
 Für Nutzer, die sich nicht mit der THM-Nutzerkennung anmelden können / wollen.
@@ -23,7 +23,7 @@ Manuell registrierten Usern wird die Rolle Guest zugewiesen
 
 Können in Modulen nur Public / Öffentliche Aufgaben sehen
 
-# Student ID = 2
+# Student ID = 4
 
 ## Global
 Für Studierende der THM. 
@@ -49,7 +49,7 @@ Rolle kann von Teacher des Moduls entfernt werden
 
 Rechte im Modul hängen von den Moduleinstellungen ab
 
-# Teacher ID = 4
+# Teacher ID = 2
 
 ## Global
 Für Dozenten der THM.
@@ -66,7 +66,7 @@ Rolle kann von Admin entfernt werden
 Kann Moduleinstellungen bearbeiten 
 Kann Aufgaben in Modulen erstellen
 
-# Admin ID = 5
+# Admin ID = 1
 
 ## Global (ONLY)
 Rolle kann über Datenbank oder von anderem Admin zu Usern hinzugefügt werden
