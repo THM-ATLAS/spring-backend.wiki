@@ -69,6 +69,25 @@ Er enthält die Variablen:
 * `username :String` der login-Benutzername.
 * `email :String` die E-Mail des Nutzers.
 
+## Notification 
+Notification ist die Benachrichtigung, wie sie in der Datenbank als Tabelle [[notification|Datenbank#notification]] zu finden ist und mit `@Table("notification")` gekennzeichnet.
+
+Sie enthält die Variablen:
+* `notification_id :Int` Einzigartige ID. Es handelt sich um den Primärschlüssel und ist mit `@Id` gekennzeichnet.
+* `title :String` Titel der Benachrichtigung.
+* `content :String` Textinhalt der Benachrichtigung.
+* `time :Timestamp` Zeitpunkt der Erstellung der Benachrichtigung.
+* `type_id :Int` die ID des Benachrichtigungstypen. 
+* `module_id :Int?` die Id des zugehörigen Moduls, ist Nullable.
+* `exercise_id :Int?` die Id der zugehörigen Aufgabe, ist Nullable.
+* `submission_id :Int?` die Id der zugehörigen Abgabe, ist Nullable.
+
+## NotificationRead
+NotificationRead ist eine Notification die zusätzlich noch für den Anfragenden User die Informationen enthält ob dieser die Benachrichtigung schon gelesen hat.
+
+Es enthält die Variabeln von `Notification` und die Variable read:
+* `read :Boolean` Wahrheitswert um anzugeben ob die Benachrichtigung schon gelesen wurde.
+
 ## Rating
 Rating ist die Bewertung einer Aufgabe, wie sie in der Datenbank als [[user_exercise_rating|Datenbank#user_exercise_rating]] zu finden ist und mit `@Table("user_exercise_rating")` gekennzeichnet.
 
