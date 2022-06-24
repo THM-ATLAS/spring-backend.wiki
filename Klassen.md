@@ -88,6 +88,13 @@ NotificationRead ist eine Notification die zusätzlich noch für den Anfragenden
 Es enthält die Variabeln von `Notification` und die Variable read:
 * `read :Boolean` Wahrheitswert um anzugeben ob die Benachrichtigung schon gelesen wurde.
 
+## NotificationType
+Notification ist der Typ einer Benachrichtigung, wie er in der Datenbank als [[notification_type|Datenbank#notification_type]] zu finden ist und mit `@Table("notification_type")` gekennzeichnet.
+
+Er enthält die Variablen:
+* `type_id :Int` Einzigartige ID. Es handelt sich um den Primärschlüssel und ist mit `@Id` gekennzeichnet.
+* `name :String` Name/Bezeichnung des Typs.
+
 ## Rating
 Rating ist die Bewertung einer Aufgabe, wie sie in der Datenbank als [[user_exercise_rating|Datenbank#user_exercise_rating]] zu finden ist und mit `@Table("user_exercise_rating")` gekennzeichnet.
 
