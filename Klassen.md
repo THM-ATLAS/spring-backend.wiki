@@ -88,12 +88,21 @@ Sie enthält die Variablen:
 ## Submission
 Submission ist die Abgabe eines Users zu einer Aufgabe, wie sie in der Datenbank als [[user_exercise_submission|Datenbank#user_exercise_submission]] zu finden ist und mit `@Table("user_exercise_submission")` gekennzeichnet.
 
-Sie enthält die variablen:
+Sie enthält die Variablen:
 * `submission_id :Int` Einzigartige ID. Es handelt sich um den Primärschlüssel und ist mit `@Id` gekennzeichnet.
 * `exercise_id` die ID der Aufgabe, zu der die Abgabe gehört.
 * `user_id` die ID des User, der die Abgabe erstellt hat.
 * `file :String` der Inhalt der Abgabe.
 * `upload_time :Timestamp` der Zeitpunkt an, dem die Abgabe abgegeben wurde.
+* `grade :Int?` die Note, mit der die Abgabe bewertet wurde.
+* `teacher_id :Int?` die ID des Users/Teachers, der die Abgabe benotet hat.
+* `comment :String` ein Kommentar zur Benotung der Abgabe 
+
+## SubmissionRating
+SubmissionRating ist die Bewertung einer Abgabe, sie besitzt ähnliche Variablen wie die Submission, aber nur die Variablen für die Bewertung, um dies leichter zu editieren.
+
+Sie enthält die Variablen:
+* `submission_id :Int` Einzigartige ID. Es handelt sich um den Primärschlüssel.
 * `grade :Int?` die Note, mit der die Abgabe bewertet wurde.
 * `teacher_id :Int?` die ID des Users/Teachers, der die Abgabe benotet hat.
 * `comment :String` ein Kommentar zur Benotung der Abgabe 
