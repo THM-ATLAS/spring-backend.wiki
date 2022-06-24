@@ -145,6 +145,7 @@ Es können Abgaben zurückgegeben, erstellt, bearbeitet und gelöscht werden:
 * `GET /users/{userID}/submissions` gibt alle Abgaben eines Nutzers zurück.
 * `GET /exercises/{exerciseID}/submissions/{submissionID}` gibt Abgabe mit IDs zurück.
 * `PUT /submissions` bearbeitet Abgabe in Requestbody.
+* `PUT /submissions/grade` bearbeitet Bewertung einer Abgabe in Requestbody.
 * `POST /submissions` erstellt Abgabe aus Requestbody.
 * `DELETE /submissions/{submissionID}` löscht Abgabe mit ID.
 
