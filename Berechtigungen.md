@@ -27,6 +27,21 @@
 | DELETE /modules/users/{moduleID}/{userID} | X    |       |         |         | X     |               |             | X             | 
 | DELETE /modules/users/{moduleID}          |      |       |         |         | X     |               |             | X             | 
 
+# Notifications
+| Request\Rolle                                           | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
+| ------------------------------------------------------- | ---- | ----- | ------- | ------- | ----- | ------------- | ----------- | ------------- |
+| GET /notifications/types                                |      |       |         |         | X     |               |             |               | 
+| GET /notifications/user/{userID}                        | X    |       |         |         | X     |               |             |               | 
+| GET /notifications/module/{moduleID}                    |      |       |         |         | X     | X             | X           | X             | 
+| POST /notifications                                     |      |       |         |         | X     |               |             |               | 
+| POST /notifications/module                              |      |       |         |         | X     |               | X           | X             | 
+| DELETE /notifications/user/{notificationID}/{userID}    | X    |       |         |         | X     |               |             |               | 
+| DELETE /notification/user/{userID}                      | X    |       |         |         | X     |               |             |               | 
+| DELETE /notification/module/{notificationID}/{moduleID} |      |       |         |         | X     |               | X           | X             |
+| DELETE /notifications/{notificationID}                  |      |       |         |         | X     |               |             |               | 
+ 
+
+
 # Ratings 
 
 | Request\Rolle                       | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
