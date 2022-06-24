@@ -124,8 +124,8 @@ Sie enthält die Variablen:
 * `teacher_id :Int?` die ID des Users/Teachers, der die Abgabe benotet hat.
 * `comment :String` ein Kommentar zur Benotung der Abgabe 
 
-## SubmissionRating
-SubmissionRating ist die Bewertung einer Abgabe, sie besitzt ähnliche Variablen wie die Submission, aber nur die Variablen für die Bewertung, um dies leichter zu editieren.
+## SubmissionGrade
+SubmissionGrade ist die Bewertung einer Abgabe, sie besitzt ähnliche Variablen wie die Submission, aber nur die Variablen für die Bewertung, um dies leichter zu editieren.
 
 Sie enthält die Variablen:
 * `submission_id :Int` Einzigartige ID. Es handelt sich um den Primärschlüssel.
