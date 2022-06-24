@@ -77,6 +77,25 @@ Es können Modulemitgliedschaften zurückgegeben, erstellt, bearbeitet und gelö
 * `DELETE /modules/users/{moduleID}/{userID}` entfernt ModuleUser aus Modul.
 * `DELETE /modules/users/{moduleID}` entfernt alle ModuleUser aus RequestBody aus Modul mit ID.
 
+## NotificationController
+Der NotificationController befasst sich mit [[Benachrichtigungen |Klassen#Notification]] und [[Typen von Benachrichtigungen| Klassen#NotificationType]].
+
+### Path 
+[[src/main/kotlin/com/example/atlasbackend/controller/NotificationController.kt|https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/NotificationController.kt]]
+
+### Notifications
+* `GET notifications/user/{userID}` gibt alle Benachrichtigungen eines Users zurück.
+* `GET notifications/module/{moduleID}` gibt alle Benachrichtigungen eines Moduls zurück. 
+* `POST notifications` erstellt eine Benachrichtigung die an alle Nutzer gesendet wird.
+* `POST notifications/module` erstellt eine Benachrichtigung die an aller Mitglieder eines Moduls gesendet wird.
+* `DELETE notifications/user/{notificationID}/{userID}` löscht eine Benachrichtigung eines Nutzers
+* `DELETE notifications/user/{userID}` löscht alle Benachrichtigungen eines Nutzers
+* `DELETE notifications/module/{notificationID}/{moduleID}` löscht für alle eine Benachrichtigung eines Moduls
+* `DELETE notifications/{notificationID}` löscht eine Benachrichtigung für alle
+
+### NotificationType
+* `GET notifications/types` gibt alle Typen von Benachrichtigungen zurück
+
 ## RatingController
 Der RatingController befasst sich mit [[Bewertungen von Aufgaben|Klassen#Rating]].
 
