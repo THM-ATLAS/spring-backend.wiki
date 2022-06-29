@@ -74,7 +74,7 @@ Version PostgreSQL: 14.3 (Debian 14.3-1.pgdg110+1) with PHP extension PDO_PgSQL
 | title           | character varying                                                                |
 | content         | character varying                                                                |
 | time            | timestamp                                                                        |
-| type            | integer                                                                          | 
+| type_id         | integer                                                                          | 
 | module_id       | integer *NULL*                                                                   |
 | exercise_id     | integer *NULL*                                                                   |
 | submission_id   | integer *NULL*                                                                   |
