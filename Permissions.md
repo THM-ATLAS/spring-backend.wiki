@@ -1,6 +1,6 @@
 # Exercises 
 
-| Request\Rolle                     | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
+| Request\Role                      | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | --------------------------------- | ---- | ----- | ------- | ------- | ----- | ------------- | ----------- | ------------- |
 | GET /exercises                    |      |       |         |         | X     |               |             |               | 
 | GET /exercises/{exerciseID}       |      |       |         |         | X     | X             | X           | X             |
@@ -13,7 +13,7 @@
 
 # Modules  
 
-| Request\Rolle                             | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
+| Request\Role                              | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ----------------------------------------- | ---- | ----- | ------- | ------- | ----- | ------------- | ----------- | ------------- |
 | GET /modules                              |      | X     | X       | X       | X     | X             | X           | X             | 
 | GET /modules/{moduleID}                   |      | X     | X       | X       | X     | X             | X           | X             | 
@@ -28,7 +28,7 @@
 | DELETE /modules/users/{moduleID}          |      |       |         |         | X     |               |             | X             | 
 
 # Notifications
-| Request\Rolle                                           | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
+| Request\Role                                            | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ------------------------------------------------------- | ---- | ----- | ------- | ------- | ----- | ------------- | ----------- | ------------- |
 | GET /notifications/types                                |      |       |         |         | X     |               |             |               | 
 | GET /notifications/user/{userID}                        | X    |       |         |         | X     |               |             |               | 
@@ -44,7 +44,7 @@
 
 # Ratings 
 
-| Request\Rolle                       | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
+| Request\Role                        | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ----------------------------------- | ---- | ----- | ------- | ------- | ----- | ------------- | ----------- | ------------- |
 | GET /ratings/exercises/{exerciseID} |      |       |         |         | X     |               | X           | X             | 
 | GET /ratings/users/{userID}         | X    |       |         |         | X     |               |             |               | 
@@ -55,20 +55,20 @@
 
 # Roles 
 
-| Request\Rolle | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
+| Request\Role | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ------------- | ---- | ----- | ------- | ------- | ----- | ------------- | ----------- | ------------- |
 | GET /roles    |      |       |         | X       | X     |               |             |               | 
 
 # Settings
 
-| Request\Rolle          | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
+| Request\Role           | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ---------------------- | ---- | ----- | ------- | ------- | ----- | ------------- | ----------- | ------------- |
 | GET /settings/{userID} | X    |       |         |         | X     |               |             |               | 
 | PUT /settings          | X    |       |         |         | X     |               |             |               | 
 
 # Submissions 
 
-| Request\Rolle                                          | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
+| Request\Role                                           | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ------------------------------------------------------ | ---- | ----- | ------- | ------- | ----- | ------------- | ----------- | ------------- |
 | GET /submissions                                       |      |       |         |         | X     |               |             |               | 
 | GET /exercises/{exerciseID}/submissions                |      |       |         |         | X     |               | X           | X             | 
@@ -81,7 +81,7 @@
 
 # Tags        
 
-| Request\Rolle                          | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
+| Request\Role                           | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | -------------------------------------- | ---- | ----- | ------- | ------- | ----- | ------------- | ----------- | ------------- |                                           
 | GET /tags                              | X    | X     | X       | X       | X     | X             | X           | X             | 
 | GET /exercises/{exerciseID}/tags       | X    | X     | X       | X       | X     | X             | X           | X             | 
@@ -94,7 +94,7 @@
 
 # Users
 
-| Request\Rolle          | Self | Guest | Student | Teacher | Admin | Modul Student | Modul Tutor | Modul Teacher |
+| Request\Role           | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ---------------------- | ---- | ----- | ------- | ------- | ----- | ------------- | ----------- | ------------- |
 | GET /users             |      |       |         | X       | X     |               |             |               | 
 | GET /users/me          | X    |       |         |         |       |               |             |               | 
