@@ -6,7 +6,7 @@ The repository must be marked with the annotation '@Repository'.
 ## Path
 [[src/main/kotlin/com/example/atlasbackend/repository|https://github.com/THM-ATLAS/spring-backend/tree/development/src/main/kotlin/com/example/atlasbackend/repository]]
 
-# our repositories
+# Our repositories
 Our repositories inherit from `CrudRepository`, which means they already provide some basic functionality. 
 
 To enable more functions, you can specify functions with the annotation `@Query("...")` a query, which is then executed on the database and returns data. If the query modifies data, such as INSERT, UPDATE, DELETE, the annotation `@Modifying` must also be specified.
