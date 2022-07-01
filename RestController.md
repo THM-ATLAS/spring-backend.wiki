@@ -1,5 +1,5 @@
 # Overview
-## Create 
+## Construction
 A RestController is a class which is specified with the annotation `@RestController`.
 RestControllers are passed a [[Service|Services]] which takes care of processing the data.
 
