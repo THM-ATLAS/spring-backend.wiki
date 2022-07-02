@@ -97,7 +97,7 @@ To pass parameters to the query, you must specify the annotation `@Param("name")
 * `getPassword` returns with the input (of a username) the value of the user's password.
 * `addPassword` processes with the input (of a username and password) the password of a user.
 
-##Iconrepository
+## Iconrepository
 ### Path
 [[src/main/kotlin/com/example/atlasbackend/repository/IconRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/IconRepository.kt]]
 
