@@ -11,6 +11,10 @@ It contains the variables:
 * `name :String` the name of the module.
 * `description: String` a short description of the module.
 * `modulePublic: Boolean` Assigns whether the module is public, with annotation @field:Column("public") to the database.
+* `icon_id :Int` Id of a Icon
+
+## AtlasModuleRet 
+AtlasModuleRet is the module that we **Ret**urn on requests. It contains everything from the Atlasmodule and the complete Icon instead of the icon_id
 
 ## AtlasUser
 AtlasUser is the user as found in the database as table [[user|Database#user]] and marked with `@Table("user")`. 
@@ -141,6 +145,10 @@ Tag is the assignment tag as found in the database as [[tag|database#tag]] and m
 It contains the variables:
 * `tag_id :Int` Unique ID. It is the primary key and is marked with `@Id`.
 * `name :String` Name of the tag
+* `icon_id :Int` Id of a Icon
+
+## TagRet 
+TagRet is the Tag that we **Ret**urn on requests. It contains everything from the Tag and the complete Icon instead of the icon_id
 
 ## UserSettings
 UserSettings are the settings that A User can make, as found in the database as [[user_settings|Database#user_settings]] and marked with `@Table("user_settings")`.
@@ -149,3 +157,10 @@ They contain the variables:
 * `user_id :Int` Unique ID. It is the primary key and is marked with `@Id`. The ID of the user to which the settings belong.
 * `language :String` the selected language.
 * `theme :String` the selected theme.
+
+## Icon 
+Icon is a icon, that can be used in tags and modules, as found in the database as [[icon|Database#user_icon]] and marked with `@Table("icon")`.
+
+it contains the variables:
+* `icon_id :Int` Unique ID. It is the primary key and is marked with `@Id`.
+* `reference :String` the reference to the Icon.
