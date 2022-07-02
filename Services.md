@@ -26,3 +26,4 @@ The main tasks are:
 ## SubmissionService
 ## TagService
 ## UserService
+## IconService
