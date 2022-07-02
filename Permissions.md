@@ -1,5 +1,4 @@
 # Exercises 
-
 | Request\Role                      | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | --------------------------------- | ---- | ----- | ------- | ------- | ----- | -------------- | ------------ | -------------- |
 | GET /exercises                    |      |       |         |         | X     |                |              |                | 
@@ -12,7 +11,6 @@
 | GET /exercises/types              |      |       |         |         | X     |                |              |                | 
 
 # Modules  
-
 | Request\Role                              | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ----------------------------------------- | ---- | ----- | ------- | ------- | ----- | -------------- | ------------ | -------------- |
 | GET /modules                              |      | X     | X       | X       | X     | X              | X            | X              | 
@@ -39,11 +37,8 @@
 | DELETE /notification/user/{userID}                      | X    |       |         |         | X     |                |              |                | 
 | DELETE /notification/module/{notificationID}/{moduleID} |      |       |         |         | X     |                | X            | X              |
 | DELETE /notifications/{notificationID}                  |      |       |         |         | X     |                |              |                | 
- 
-
 
 # Ratings 
-
 | Request\Role                        | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ----------------------------------- | ---- | ----- | ------- | ------- | ----- | -------------- | ------------ | -------------- |
 | GET /ratings/exercises/{exerciseID} |      |       |         |         | X     |                | X            | X              | 
@@ -54,20 +49,17 @@
 | DELETE /ratings/{ratingID}          | X    |       |         |         | X     |                |              |                | 
 
 # Roles 
-
 | Request\Role  | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ------------- | ---- | ----- | ------- | ------- | ----- | -------------- | ------------ | -------------- |
 | GET /roles    |      |       |         | X       | X     |                |              |                | 
 
 # Settings
-
 | Request\Role           | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ---------------------- | ---- | ----- | ------- | ------- | ----- | -------------- | ------------ | -------------- |
 | GET /settings/{userID} | X    |       |         |         | X     |                |              |                | 
 | PUT /settings          | X    |       |         |         | X     |                |              |                | 
 
 # Submissions 
-
 | Request\Role                                           | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ------------------------------------------------------ | ---- | ----- | ------- | ------- | ----- | -------------- | ------------ | -------------- |
 | GET /submissions                                       |      |       |         |         | X     |                |              |                | 
@@ -80,7 +72,6 @@
 | DELETE /submissions/{submissionID}                     | X    |       |         |         | X     |                | X            | X              | 
 
 # Tags        
-
 | Request\Role                           | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | -------------------------------------- | ---- | ----- | ------- | ------- | ----- | -------------- | ------------ | -------------- |                                           
 | GET /tags                              | X    | X     | X       | X       | X     | X              | X            | X              | 
@@ -91,9 +82,7 @@
 | DELETE /tags/{tagID}                   |      |       |         | X       | X     |                |              |                | 
 | DELETE /exercises/{exerciseID}/{tagID} |      |       |         |         | X     |                | X            | X              | 
 
-
 # Users
-
 | Request\Role           | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
 | ---------------------- | ---- | ----- | ------- | ------- | ----- | -------------- | ------------ | -------------- |
 | GET /users             |      |       |         | X       | X     |                |              |                | 
@@ -104,3 +93,10 @@
 | POST /users/multiple   |      |       |         |         | X     |                |              |                | 
 | DELETE /users/{id}     | X    |       |         |         | X     |                |              |                | 
 | DELETE /users/multiple |      |       |         |         | X     |                |              |                | 
+
+# Icons
+| Request\Role           | Self | Guest | Student | Teacher | Admin | Module Student | Module Tutor | Module Teacher |
+| ---------------------- | ---- | ----- | ------- | ------- | ----- | -------------- | ------------ | -------------- |
+| GET /icons             |      | X     | X       | X       | X     |                |              |                | 
+| POST /icons            |      |       |         |         | X     |                |              |                | 
+| DELETE /icons/{iconID} |      |       |         |         | X     |                |              |                | 
