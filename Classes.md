@@ -158,8 +158,8 @@ They contain the variables:
 * `language :String` the selected language.
 * `theme :String` the selected theme.
 
-## Icon 
-Icon is a icon, that can be used in tags and modules, as found in the database as [[icon|Database#user_icon]] and marked with `@Table("icon")`.
+## AtlasIcon 
+AtlasIcon is a icon, that can be used in tags and modules, as found in the database as [[icon|Database#user_icon]] and marked with `@Table("icon")`.
 
 it contains the variables:
 * `icon_id :Int` Unique ID. It is the primary key and is marked with `@Id`.
