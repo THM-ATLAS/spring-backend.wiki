@@ -83,6 +83,10 @@ To pass parameters to the query, you must specify the annotation `@Param("name")
 * `getExerciseTags` returns all tags of a task with the input (the id of the task).
 * `addExerciseTag` adds a tag to a task with the input (the id of the task and the tag).
 * `removeExerciseTag` removes a tag from a task with the input (the task id and the tag).
+* `getModuleTags` returns all tags of a Module with the input (the id of the module). 
+* `addModuleTag` adds a tag to a Module with the input (the id of tag and module).
+* `removeModuleTag` remove a tog of a Module with the input (the id of tag and module).
+
 
 ## UserRepository
 ### Path
