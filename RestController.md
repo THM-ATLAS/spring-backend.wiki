@@ -184,3 +184,15 @@ Tags can be returned, created, edited and deleted:
 * `POST /users/multiple` creates multiple users from Requestbody.
 * `DELETE /users/{id}` deletes users with ID.
 * `DELETE /users/multiple` deletes users from Requestbody.
+
+## IconController
+The IconController deals with [[Icons|Classes#Icon]]
+
+### Path
+[[src/main/kotlin/com/example/atlasbackend/controller/IconController.kt|https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/IconController.kt]]
+
+### Icons can be retruned, created and deleted
+* `GET /icons` returns all Icons
+* `POST /icons` creates an Icon
+* `DELETE /icons/{idconID}` deletes an Icon
+
