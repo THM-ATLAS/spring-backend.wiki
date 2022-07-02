@@ -10,6 +10,7 @@ It contains the variables:
 * `module_id :Int` Unique ID. It is the primary key and is marked with `@Id`.
 * `name :String` the name of the module.
 * `description: String` a short description of the module.
+* `modulePublic: Boolean` Assigns whether the module is public, with annotation @field:Column("public") to the database.
 
 ## AtlasUser
 AtlasUser is the user as found in the database as table [[user|Database#user]] and marked with `@Table("user")`. 
