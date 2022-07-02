@@ -186,7 +186,7 @@ Tags can be returned, created, edited and deleted:
 * `DELETE /users/multiple` deletes users from Requestbody.
 
 ## IconController
-The IconController deals with [[Icons|Classes#AtlasIcon]]
+The IconController deals with [[Icons|Classes#atlasicon]]
 
 ### Path
 [[src/main/kotlin/com/example/atlasbackend/controller/IconController.kt|https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/IconController.kt]]
