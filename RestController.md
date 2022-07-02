@@ -164,6 +164,9 @@ Tags can be returned, created, edited and deleted:
 * `POST /exercises/{exerciseID}/{tagID}` adds tag to a task.
 * `Delete /tags/{tagID}` deletes tag with ID.
 * `DELETE /exercises/{exerciseID}/{tagID}` removes tag from task.
+* `GET modules/{moduleID}/tags` returns tags of a Module
+* `POST modules/tags/{moduleID}/{tagID}` adds tag to a Module
+* `DELETE module/tags/{moduleID}/{tagID}` removes tag from a Module
 
 ## UserController
 The UserController deals with [[Users|Classes#AtlasUser]]
