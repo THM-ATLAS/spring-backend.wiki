@@ -14,16 +14,3 @@ The main tasks are:
 * Checking the input data, if it is possible to continue working with it or if it would cause errors.
 * Interacting with the repositories requesting the required data from the database.
 * Returning the data in the requested form, converting database content to content that the frontend wants to display.
- 
-
-
-# our services
-## ExerciseService
-## ModuleService
-## RatingService
-## RoleService
-## SettingsService
-## SubmissionService
-## TagService
-## UserService
-## IconService
