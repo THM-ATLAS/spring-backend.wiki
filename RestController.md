@@ -44,9 +44,12 @@ The ExerciseController deals with [[Tasks|Classes#Exercise]] and [[Task Types|Cl
 ### Tasks
 Tasks can be returned, created, edited and deleted:
 * `GET /exercises` returns all tasks.
+* `GET /exercises/pages/{pageSize}/{pageNr}` returns a page of all tasks.
 * `GET /exercises/{exerciseID}` returns the task with ID.
 * `GET /exercises/user/{userID}` returns all tasks to which a user has access.
+* `GET /exercises/user/{userID}/pages/{pageSize}/{pageNr}` returns a page of all tasks to which a user has access.
 * `GET /exercises/module/{modID}` returns all tasks that belong to a module.
+* `GET /exercises/module/{modID}/pages/{pageSize}/{pageNr}` returns a page of all tasks that belong to a module.
 * `POST /exercises` creates the task from the requestbody.
 * `PUT /exercises` processes the task in the requestbody.
 * `DELETE /exercises/{exerciseID}` deletes tasks with ID.
@@ -70,6 +73,8 @@ Modules can be returned, created, edited and deleted:
 
 ### Module memberships 
 Module memberships can be returned, created, edited and deleted:
+* `GET /modules` returns all modules
+* `GET /modules/pages/{pageSize}/{pageNr}` returns a page of all modules
 * `GET /modules/users/{moduleID}` returns all users that are members of a module.
 * `POST /modules/users/{moduleID}` adds ModuleUser from RequestBody to module with ID.
 * `POST modules/users/multiple/{moduleID}` adds multiple ModuleUser from RequestBody to module with ID.
@@ -177,6 +182,7 @@ The UserController deals with [[Users|Classes#AtlasUser]]
 ### User
 Tags can be returned, created, edited and deleted:
 * `GET /users` returns all users.
+* `GET /users/pages/{pageSize}/{pageNr}` returns a page of all users.
 * `GET /users/me` returns logged in user.
 * `GET /users/{id}` returns user with ID.
 * `PUT /users` processes users in Requestbody.
