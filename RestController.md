@@ -163,6 +163,7 @@ The TagController deals with [[TaskTags|Classes#Tag]]
 ### Tags
 Tags can be returned, created, edited and deleted:
 * `GET /tags` returns all tags.
+* `GET /tags/pages/{pageSize}/{pageNr} returns a page of all tags`
 * `GET /exercises/{exerciseID}/tags` returns all tags of a task.
 * `PUT /tags` processes tag in requestbody.
 * `POST /tags` creates tag from requestbody.
