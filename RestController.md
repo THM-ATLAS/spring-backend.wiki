@@ -146,9 +146,12 @@ The SubmissionController deals with [[Submission|Classes#Submission]]
 ### Submissions 
 Submissions can be returned, created, edited and deleted:
 * `GET /submissions` returns all submissions.
-* `GET /exercises/{exerciseID}/submissions` returns all submissions for a task.
-* GET /users/{userID}/submissions` returns all submissions of a user.
-* GET /exercises/{exerciseID}/submissions/{submissionID}` returns submissions with IDs.
+* `GET /submissions/pages/{pageSize}/{pageNr}` returns a page of all submissions
+* `GET /exercises/{exerciseID}/submissions` returns all submissions for an exercise.
+* `GET /exercises/{exerciseID}/submissions/pages/{pageSize}/{pageNr}` returns a page of all submissions to an exercise
+* `GET /users/{subUserID}/submissions` returns all submissions of a user.
+* `GET /users/{subUserID}/submissions/pages/{pageSize}/{pageNr}` returns a page of all submissions of a user
+* `GET /exercises/{exerciseID}/submissions/{submissionID}` returns submissions with IDs.
 * `PUT /submissions` processes submission in requestbody.
 * `PUT /submissions/grade` processes grade of a submission in requestbody.
 * `POST /submissions` creates submission from requestbody.
