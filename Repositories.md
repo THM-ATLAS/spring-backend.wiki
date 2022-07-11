@@ -52,6 +52,20 @@ The AssetRepository has additional functions, we are only using the buildin func
 * `removeUser` removes a user from a module, with the input of the id of the user and module.
 * `loadPage` returns a page of all modules, with the input of a page-size and an offset.
 
+## ModuleLinkRepository
+### Path
+[[src/main/kotlin/com/example/atlasbackend/repository/ModuleLinkRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/ModuleLinkRepository.kt]]
+
+### functions
+* `getLinks` returns all links of a module with the input of the module_id
+
+## ModuleAssetRepository
+### Path
+[[src/main/kotlin/com/example/atlasbackend/repository/ModuleAssetRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/ModuleAssetRepository.kt]]
+
+### functions
+* `getAssets` returns all Assets of a module with the input of the module_id
+
 ## RatingRepository
 ### Path
 [[src/main/kotlin/com/example/atlasbackend/repository/RatingRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/RatingRepository.kt]]
@@ -59,7 +73,7 @@ The AssetRepository has additional functions, we are only using the buildin func
 ### functions
 * `getByExerciseId` returns all the ratings of the task with the input of the id of the task.
 * `getByUserId` returns all the assessment of the user, with the input of the id of the user.
-* `averageExerciseRating` returns the average rating of the task, with the input ofthe Id of the task.
+* `averageExerciseRating` returns the average rating of the task, with the input of the Id of the task.
 
 ## RoleRepository
 ### Path
@@ -119,10 +133,21 @@ FileSubmissionRepository has no functions apart from the builtin CrudRepository-
 [[src/main/kotlin/com/example/atlasbackend/repository/McAnswerRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/McAnswerRepository.kt]]
 
 ### functions
-* `getAnswersForQuestion`
-* ``
-* ``
-* ``
+* `getAnswersForQuestion` returns all answers to a Questions with the input of the question_id
+* `delAnswersForQuestion` removes all answers to a Questions with the input of the question_id
+* `getAnswersBySubmission` returns all answers to a Submission with the input of the submission_id
+* `addAnswersBySubmission` adds an answer to a Submission with the input of submission_id, answer_id and boolean marked
+* `editAnswersBySubmission` edits an answer of a Submission with the input of submission_id, answer_id and boolean marked
+* `deleteAnswersBySubmission` deletes all answers to a Submission with the input of the submission_id
+
+## McQuestionRepository
+### Path
+[[src/main/kotlin/com/example/atlasbackend/repository/McQuestionRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/McQuestionRepository.kt]]
+
+### functions
+* `getMcForExercise` returns all Questions to an exercise with the input of the exercise_id
+* `delQuestionsForExercise` removes all Questions to an exercise with the input of the exercise_id
+
 ## TagRepository
 ### path
 [[src/main/kotlin/com/example/atlasbackend/repository/TagRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/TagRepository.kt]]
