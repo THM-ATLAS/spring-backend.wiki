@@ -13,9 +13,16 @@ To enable more functions, you can specify functions with the annotation `@Query(
 
 To pass parameters to the query, you must specify the annotation `@Param("name")` with parameter names in the function arguments and then you can use them in the query with `:name`
 
+## AssetReposititory
+### Path
+[[src/main/kotlin/com/example/atlasbackend/repository/AssetRepostitory.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/AssetRepository.kt]]
+
 ## ExerciseRepository
 ### Path
 [[src/main/kotlin/com/example/atlasbackend/repository/ExerciseRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/ExerciseRepository.kt]]
+
+### functions
+The AssetRepository has additional functions, we are only using the buildin functions of the crudRepository
 
 ### functions
 * `getExercisesByModule` returns all exercises of the module , with input of the id of a module.
@@ -77,15 +84,53 @@ To pass parameters to the query, you must specify the annotation `@Param("name")
 ### functions
 * `getSubmissionsByExercise` returns all submissions of a task, with the input the id of the task.
 * `getSubmissionsByUser` returns all submissions of a user, with the input of the id of a user.
- 
+
+## CodeSubmissionRepository
+### Path
+[[src/main/kotlin/com/example/atlasbackend/repository/CodeSubmissionRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/CodeSubmissionRepository.kt]]
+
+### funtions
+* `insertCodeSubmission` adds a code-Submission with the input of the submission_id, the content and the code-language
+
+## LanguageRepository
+### Path
+[[src/main/kotlin/com/example/atlasbackend/repository/LanguageRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/LanguageRepository.kt]]
+
+### functions
+The LanguageRepository has no functions apart from the builtin crudRepository functions 
+
+## FileSubmissionRepository
+### Path 
+[[src/main/kotlin/com/example/atlasbackend/repository/FileSubmissionRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/FileSubmissionRepository.kt]]
+
+### functions
+FileSubmissionRepository has no functions apart from the builtin CrudRepository-functions
+
+## FreeSubmissionRepository
+### Path
+[[src/main/kotlin/com/example/atlasbackend/repository/FreeSubmissionRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/FreeSubmissionRepository.kt]]
+
+### functions
+* `getExerciseSubmissionForUser` return the free-text-submission of an user on an exercise with the input of the user_id and exercise_id
+* `insertFreeSubmission` adds a free-text-Submission with the input of the submission_id and the content
+
+## McAnswerRepository
+### Path
+[[src/main/kotlin/com/example/atlasbackend/repository/McAnswerRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/McAnswerRepository.kt]]
+
+### functions
+* `getAnswersForQuestion`
+* ``
+* ``
+* ``
 ## TagRepository
 ### path
 [[src/main/kotlin/com/example/atlasbackend/repository/TagRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/TagRepository.kt]]
 
-### Fuctions
+### functions
 * `getExerciseTags` returns all tags of an exercise, with the input of the id of the exercise.
 * `addExerciseTag` adds a tag to an exercise, with the input of the id of the exercise and the tag.
-* `removeExerciseTag` removes a tag from a exercise, with the input ofthe exercise id and the tag.
+* `removeExerciseTag` removes a tag from a exercise, with the input of the exercise id and the tag.
 * `getModuleTags` returns all tags of a Module, with the input of the id of the module. 
 * `addModuleTag` adds a tag to a Module, with the input of the id of tag and module.
 * `removeModuleTag` remove a tog of a Module, with the input the id of tag and module.
@@ -104,6 +149,9 @@ To pass parameters to the query, you must specify the annotation `@Param("name")
 ## Iconrepository
 ### Path
 [[src/main/kotlin/com/example/atlasbackend/repository/IconRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/IconRepository.kt]]
+
+### functions 
+The Iconrepository has no functions apart from the builtin CrudRepository functions
 
 
 
