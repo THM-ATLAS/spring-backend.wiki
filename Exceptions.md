@@ -23,6 +23,7 @@ List of all exceptions with short description sorted by status codes
 
 `Invalid<Class>IDException` Invalid ID when creating <Class> (Must be zero)
 
+`IconInUseException` Icon still in use, cannot be deleted
 
 ### [401] Unauthorized
 `InvalidCredentialsException` Invalid Credentials when trying to log in
@@ -35,15 +36,7 @@ List of all exceptions with short description sorted by status codes
 
 `NoPermissionToEdit<Class>Exception` User is not allowed to edit this <Class>
 
-`NoPermissionToModifyTagsException` User is not allowed to create/edit/delete tags
-
-`NoPermissionToModifyExerciseTagsException` User is not allowed to assign/remove tags for this exercise
-
-`NoPermissionToModifyUserRolesException` User is not allowed to assign/remove roles of a user
-
-`NoPermissionToModifyMultipleUsersException` User is not allowed to add/remove multiple users at once
-
-`NoPermissionToModifyAdminException` User is not allowed to modify admins (no one is)
+`NoPermissionToModify<Class>Exception` User is not allowed to create/edit/delete >Class>
 
 `NoPermissionToAddUserToModuleException` User is not allowed to add this user to module
 
@@ -57,7 +50,15 @@ List of all exceptions with short description sorted by status codes
 
 `NoAccessToExerciseException` User doesn't have access to exercise
 
-`UserNeedsToSubmitBeforeRatingException` User didn't enter Submission for this Exercise, can't rate exercise
+`UserNeedsToSubmitBeforeRatingException` User didn't enter submission for this exercise, can't rate exercise
+
+`NoPermissionToPostNotificationException` User has no Permission to send this notification
+
+`NoPermissionToRemoveNotificationRelationException` User has no Permission remove this Notification for this user
+
+`NoPermissionToCreateIconException` Only Admins can create new Icons
+
+`NoPermissionToMarkAsReadException` Users may only mark their own notifications as read
 
 
 ### [404] Not Found
@@ -71,6 +72,19 @@ List of all exceptions with short description sorted by status codes
 
 `UserAlreadyExistsException` Username already exists in the database
 
+`SubmissionAlreadyExistsException` User already submitted to that task
+
+`WrongSubmissionTypeException` Exercise Type and submission types have to match. The submission type given inside the submission and the actually given type have to match
+
+`QuestionDoesNotBelongToExerciseException` Question given to a wrong task
+
+`AnswerDoesNotBelongToQuestionException` Answer was given to a false question
+
+`ExerciseMustIncludeMcSchemeException` Exercises with mc type must include a mc scheme
+
+`ReservedLdapUsernameException` The submitted username is reserved for LDAP users
+
+`BadPasswordException` The submitted password does not meet the required criteria
 
 ## [5xx] Server Errors
 
