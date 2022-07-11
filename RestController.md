@@ -34,10 +34,22 @@ Every handler is also annotated with `@ApiResponses` which defines the response 
 The FrontendController ensures that requests for which no other RESTController exists are forwarded to the frontend.
 
 ## AssetController
-The AssetController deals with raw [[Assets|Classes#Asset]] and their [[Base64 encoded counterparts|Classes#AssetBase64]]
+The AssetController deals with raw [[Assets|Classes#Asset]] and their [[Base64 encoded counterparts|Classes#AssetBase64]].
 
 ### Path
 [[src/main/kotlin/com/example/atlasbackend/controller/AssetController.kt|https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/AssetController.kt]]
+
+### Encoded assets
+Encoded assets can be returned, created, edited and deleted:
+* `GET /assets/{id}` returns an asset.
+* `POST /assets` creates an asset.
+* `PUT /assets` updates an asset.
+* `DELETE /assets/{id}` deletes an asset.
+
+### Raw assets
+Raw assets may be viewed if they are a picture or downloaded as files:
+* `GET /assets/{id}/view` returns the image as PNG.
+* `GET /assets/{id}/download` returns a download prompt containing the file.
 
 ## ExerciseController
 The ExerciseController deals with [[Tasks|Classes#Exercise]] and [[Task Types|Classes#ExerciseType]].
@@ -60,16 +72,17 @@ Tasks can be returned, created, edited and deleted:
 
 ### Task types
 Task types can be requested:
-* `GET /exercises/types` returns all types of outputs. 
+* `GET /exercises/types` returns all types. 
 
 ## ModuleController
-The ModuleController deals with [[Modules|Classes#AtlasModules]] and [[ModuleMemberships|Classes#ModuleUser]].
+The ModuleController deals with [[modules|Classes#AtlasModules]], [[module memberships|Classes#ModuleUser]] and module referrals such as [[links|Classes#ModuleLinkRef]] and [[files|Classes#ModuleAssetRef]].
 
 ### Path
 [[src/main/kotlin/com/example/atlasbackend/controller/ModuleController.kt|https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/ModuleController.kt]]
 ### Modules
 Modules can be returned, created, edited and deleted:
 * `GET /modules` returns all modules.
+* `GET /modules/pages/{pageSize}/{pageNr}` returns a page of all modules
 * `GET /modules/{moduleID}` returns module with requested ID.
 * `POST /modules` creates the module from the requestbody.
 * `PUT /modules` processes the module in the requestbody.
@@ -77,14 +90,21 @@ Modules can be returned, created, edited and deleted:
 
 ### Module memberships 
 Module memberships can be returned, created, edited and deleted:
-* `GET /modules` returns all modules
-* `GET /modules/pages/{pageSize}/{pageNr}` returns a page of all modules
 * `GET /modules/users/{moduleID}` returns all users that are members of a module.
 * `POST /modules/users/{moduleID}` adds ModuleUser from RequestBody to module with ID.
 * `POST modules/users/multiple/{moduleID}` adds multiple ModuleUser from RequestBody to module with ID.
 * `PUT /modules/users/{moduleID}` processes ModuleUser in module with ID.
 * `DELETE /modules/users/{moduleID}/{userID}` removes ModuleUser from module.
 * `DELETE /modules/users/{moduleID}` removes all ModuleUser from RequestBody from module with ID.
+
+### Module referrals
+Module referrals can be returned, created and deleted:
+* `GET /modules/referrals/links/{module_id}` returns all link referrals.
+* `GET /modules/referrals/assets/{module_id}` returns all asset referrals.
+* `POST /modules/referrals/links/{module_id}` creates a link referral.
+* `POST /modules/referrals/assets/{module_id}` creates an asset referral.
+* `DELETE /modules/referrals/links/{module_id}/{referral_id}` deletes a link referral by ID.
+* `DELETE /modules/referrals/assets/{module_id}/{referral_id}` deletes an asset referral by ID.
 
 ## NotificationController
 The NotificationController deals with [[Notifications |Classes#Notification]] and [[Types of Notifications| Classes#NotificationType]].
