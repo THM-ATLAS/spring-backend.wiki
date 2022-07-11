@@ -4,8 +4,8 @@ https://www.adminer.org/
 
 Version PostgreSQL: 14.3 (Debian 14.3-1.pgdg110+1) with PHP extension PDO_PgSQL
 # model
-## schema created automatically by Adminer:
-![Adminer_Schema](https://user-images.githubusercontent.com/85076772/174447987-c622706a-81ce-4367-b5c5-4abd1a03998e.png)
+## Entity Relationship Diagram Model:
+![DBMS ER](https://i.imgur.com/59OLyzT.jpg)
 # tables
 ## exercise
 ### structure
