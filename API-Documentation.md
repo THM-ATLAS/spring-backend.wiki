@@ -17,6 +17,7 @@ springdoc.swagger-ui.path=/api/docs
 springdoc.api-docs.path=/api/docs/raw
 ```
 Then it can be called under e.g. localhost:8080/api/docs.
+our docs can be called under http://atlas.mni.thm.de/api/docs
 
 # Expand and edit
 The API documentation can be extended and edited In the [[RestConrollers|RestController]] .
