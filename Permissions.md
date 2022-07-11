@@ -68,6 +68,7 @@
 | GET /exercises/{exerciseID}/submissions/{submissionID} | X    |       |         |         | X     |                | X            | X              | 
 | PUT /submissions                                       | X    |       |         |         | X     |                |              |                | 
 | PUT /submissions/grade                                 |      |       |         |         | X     |                | X            | X              | 
+| DELETE /submissions/grade                              |      |       |         |         | X     |                | X            | X              | 
 | POST /submissions                                      | X    |       |         |         | X     |                |              |                | 
 | DELETE /submissions/{submissionID}                     | X    |       |         |         | X     |                | X            | X              | 
 
