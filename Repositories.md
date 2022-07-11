@@ -17,12 +17,12 @@ To pass parameters to the query, you must specify the annotation `@Param("name")
 ### Path
 [[src/main/kotlin/com/example/atlasbackend/repository/AssetRepostitory.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/AssetRepository.kt]]
 
+### functions
+The AssetReposititory has no functions apart from the inherited crudRepository functions
+
 ## ExerciseRepository
 ### Path
 [[src/main/kotlin/com/example/atlasbackend/repository/ExerciseRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/ExerciseRepository.kt]]
-
-### functions
-The AssetRepository has additional functions, we are only using the buildin functions of the crudRepository
 
 ### functions
 * `getExercisesByModule` returns all exercises of the module , with input of the id of a module.
@@ -31,14 +31,6 @@ The AssetRepository has additional functions, we are only using the buildin func
 * `loadPage` returns a page of all exercises, with the input of a page-size and an offset. 
 * `getExercisesByUserByPage` like getExercisesByUser but only returns a page of all tasks to which a user has access, with the input of a page-size and an offset.
 * `getExercisesByModuleByPage` like getExercisesByModule but only returns a page of all exercises of the module, with the input of a page-size and an offset.
-
-## ExerciseTypeRepository
-### Path
-[[src/main/kotlin/com/example/atlasbackend/repository/ExerciseTypeRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/ExerciseTypeRepository.kt]]
-
-### functions
-* `getExerciseTypeName` returns the name of a type, with input of the id of the type.
-* `getExerciseTypeID` returns the id of a type, with input of the name of a type.
 
 ## ModuleRepository
 ### Path
@@ -96,8 +88,18 @@ The AssetRepository has additional functions, we are only using the buildin func
 [[src/main/kotlin/com/example/atlasbackend/repository/SubmissionRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/SubmissionRepository.kt]]
 
 ### functions
-* `getSubmissionsByExercise` returns all submissions of a task, with the input the id of the task.
+* `loadPage` returns a page of all submissions
+* `getSubmissionsByExercise` returns all submissions of a exercise, with the input the id of the exercise.
+* `getSubmissionsByExerciseByPage` returns a page of all submissions of a exercise, with the input the id of the exercise.
 * `getSubmissionsByUser` returns all submissions of a user, with the input of the id of a user.
+* `getSubmissionsByUserByPage` returns a page of all submissions of a user, with the input of the id of a user.
+* `getExerciseSubmissionForUser` returns a Submission of a user to an exercise 
+
+## SubmissionTypeRepository
+[[src/main/kotlin/com/example/atlasbackend/repository/SubmissionTypeRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/SubmissionTypeRepository.kt]]
+
+### functions
+The SubmissionTypeRepositoryhas no functions apart from the inherited crudRepository functions
 
 ## CodeSubmissionRepository
 ### Path
@@ -111,14 +113,14 @@ The AssetRepository has additional functions, we are only using the buildin func
 [[src/main/kotlin/com/example/atlasbackend/repository/LanguageRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/LanguageRepository.kt]]
 
 ### functions
-The LanguageRepository has no functions apart from the builtin crudRepository functions 
+The LanguageRepository has no functions apart from the inheritedcrudRepository functions 
 
 ## FileSubmissionRepository
 ### Path 
 [[src/main/kotlin/com/example/atlasbackend/repository/FileSubmissionRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/FileSubmissionRepository.kt]]
 
 ### functions
-FileSubmissionRepository has no functions apart from the builtin CrudRepository-functions
+FileSubmissionRepository has no functions apart from the inherited CrudRepository-functions
 
 ## FreeSubmissionRepository
 ### Path
@@ -159,7 +161,7 @@ FileSubmissionRepository has no functions apart from the builtin CrudRepository-
 * `getModuleTags` returns all tags of a Module, with the input of the id of the module. 
 * `addModuleTag` adds a tag to a Module, with the input of the id of tag and module.
 * `removeModuleTag` remove a tog of a Module, with the input the id of tag and module.
-
+* `loadPage` returns a page of all tags
 
 ## UserRepository
 ### Path
@@ -176,7 +178,28 @@ FileSubmissionRepository has no functions apart from the builtin CrudRepository-
 [[src/main/kotlin/com/example/atlasbackend/repository/IconRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/IconRepository.kt]]
 
 ### functions 
-The Iconrepository has no functions apart from the builtin CrudRepository functions
+The Iconrepository has no functions apart from the inherited CrudRepository functions
 
+## NotificationRepository
+### Path
+[[src/main/kotlin/com/example/atlasbackend/repository/NotificationRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/NotificationRepository.kt]]
+
+### functions
+* `getNotificationsByUser` returns all notifications for a user with the input of the user_id 
+* `getUserIdByNotification` returns the user_id for a notification with the input of the notification_id
+* `getNotificationsByModule` returns all notifications of a module with the input of the module_id
+* `deleteByIdByUser` removes a notification of a user with the input of the notification_id and user_id
+* `deleteByUser` removes all notifications of a user with the input of the user_id
+* `addNotificationByUser` adds a notification for a user with the input of the user_id an d notification_id
+* `getReadStatus` return the status if a notification is read with the input of the user_id and notification_id
+* `countNotificationRelations` returns the count of notifications of a user with the input of the notification_id
+* `updateReadStatus` updates the status if the notification is read with the input of the notification_id, user_id and a boolean status
+
+## NotificationTypeRepository
+### Path
+[[src/main/kotlin/com/example/atlasbackend/repository/NotificationTypeRepository.kt|https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/repository/NotificationTypeRepository.kt]]
+
+### functions
+The NotificationTypeRepository has no functions apart from the inherited CrudRepository functions
 
 
