@@ -1,39 +1,43 @@
 # Overview
 ## Construction
-A RestController is a class which is specified with the annotation `@RestController`.
-RestControllers are passed a [[Service|Services]] which takes care of processing the data.
+A RestController is a class specified by the `@RestController` annotation.
+RestControllers take a [[Service|Services]] as an argument that handles data processing.
 
 
 ## Path
 [[src/main/kotlin/com/example/atlasbackend/controller|https://github.com/THM-ATLAS/spring-backend/tree/master/src/main/kotlin/com/example/atlasbackend/controller]]
 
 ## Mapping 
-In our RestControllers we map our Restful API.
-All RestControllers are assigned the annotation `@RequestMapping("/api/")`.
+RestControllers specify the mapping of our Restful API.
+Every RestController is annotated by `@RequestMapping("/api/")`, specifying that all subsequent mappings are starting at `host/api/` rather than the host URL.
 
-For each of our main routes, we create a controller that deals with that route.
-
-Within the RestController, functions are assigned a route via annotations : 
+Each route has its specific handler method that is defined by annotating a method with one of the following:
 * `@GetMapping(/route/...)`
 * `@PostMapping(/route/...)`
 * `@PutMapping(/route/...)`
 * `@DeleteMapping(/route/...)`
 
-## Functions 
-In the functions the data of the request is passed to the [[Services|Services]].
+## Handler methods
+The handler methods pass the deserialized data to its corresponding [[Service|Services]].
 
-In the arguments of the function the body of the request can be passed with the annotation `@RequestBody` and the path variable can be passed with `@PathVariable`.
+A handler can receive the body of the request if annotated with `@RequestBody` and the path variable with `@PathVariable`.
 
 ### Security 
-To be able to check the rights of the user who has just sent a request, the principal / user must be passed in each function, this is done with the annotation `@AuthenticationPrincipal user : AtlasUser`. 
+To check the permissions of the user who has just sent a request, the AuthenticationPrincipal (currently logged-in user) must be passed in each method, this is done with the annotation `@AuthenticationPrincipal user: AtlasUser`. 
 
 ## API Documentation 
-In the RestControllers, we also customize the [[API Documentation|API Documentation]] for each route.
+Every handler is also annotated with `@ApiResponses` which defines the response codes and possible errors for our [[API Documentation|API Documentation]]
 
-## Our RestController
+# Our RestControllers
 
 ## FrontendController
-The FrontendController ensures that requests for which no other RESTController exists are forwarded to the frontend:
+The FrontendController ensures that requests for which no other RESTController exists are forwarded to the frontend.
+
+## AssetController
+The AssetController deals with raw [[Assets|Classes#Asset]] and their [[Base64 encoded counterparts|Classes#AssetBase64]]
+
+### Path
+[[src/main/kotlin/com/example/atlasbackend/controller/AssetController.kt|https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/AssetController.kt]]
 
 ## ExerciseController
 The ExerciseController deals with [[Tasks|Classes#Exercise]] and [[Task Types|Classes#ExerciseType]].
