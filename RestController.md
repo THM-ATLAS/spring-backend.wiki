@@ -92,7 +92,7 @@ Modules can be returned, created, edited and deleted:
 Module memberships can be returned, created, edited and deleted:
 * `GET /modules/users/{moduleID}` returns all users that are members of a module.
 * `POST /modules/users/{moduleID}` adds ModuleUser from RequestBody to module with ID.
-* `POST modules/users/multiple/{moduleID}` adds multiple ModuleUser from RequestBody to module with ID.
+* `POST /modules/users/multiple/{moduleID}` adds multiple ModuleUser from RequestBody to module with ID.
 * `PUT /modules/users/{moduleID}` processes ModuleUser in module with ID.
 * `DELETE /modules/users/{moduleID}/{userID}` removes ModuleUser from module.
 * `DELETE /modules/users/{moduleID}` removes all ModuleUser from RequestBody from module with ID.
@@ -113,14 +113,15 @@ The NotificationController deals with [[Notifications |Classes#Notification]] an
 [[src/main/kotlin/com/example/atlasbackend/controller/NotificationController.kt|https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/NotificationController.kt]]
 
 ### Notifications
-* `GET notifications/user/{userID}` returns all notifications of a user.
-* `GET notifications/module/{moduleID}` returns all notifications of a module. 
-* `POST notifications` creates a notification that is sent to all users.
-* `POST notifications/module` creates a notification that is sent to all members of a module.
-* `DELETE notifications/user/{notificationID}/{userID}` deletes a notification of a user.
-* `DELETE notifications/user/{userID}` deletes all notifications of a user
-* `DELETE notifications/module/{notificationID}/{moduleID}` deletes a notification of a module for all of them
-* `DELETE notifications/{notificationID}` deletes one notification for all
+* `GET /notifications/user/{userID}` returns all notifications of a user.
+* `GET /notifications/module/{moduleID}` returns all notifications of a module. 
+* `POST /notifications` creates a notification that is sent to all users.
+* `POST /notifications/module` creates a notification that is sent to all members of a module.
+* `PUT /notifications/user/{notification_id}/{user_id}` marks a notification as read.
+* `DELETE /notifications/user/{notificationID}/{userID}` deletes a notification of a user.
+* `DELETE /notifications/user/{userID}` deletes all notifications of a user
+* `DELETE /notifications/module/{notificationID}/{moduleID}` deletes a notification of a module for all of them
+* `DELETE /notifications/{notificationID}` deletes one notification for all
 
 ### NotificationType
 * `GET notifications/types` returns all types of notifications
@@ -175,7 +176,10 @@ Submissions can be returned, created, edited and deleted:
 * `GET /exercises/{exerciseID}/submissions/pages/{pageSize}/{pageNr}` returns a page of all submissions to an exercise
 * `GET /users/{subUserID}/submissions` returns all submissions of a user.
 * `GET /users/{subUserID}/submissions/pages/{pageSize}/{pageNr}` returns a page of all submissions of a user
-* `GET /exercises/{exerciseID}/submissions/{submissionID}` returns submissions with IDs.
+* `GET /submissions/{submission_id}` returns a submission by ID.
+* `GET /exercises/{exerciseID}/submission` returns the submission of the logged-in user.
+* `GET /submissions/code/languages` returns all code languages for the code-type submission.
+* `GET /submissions/code/languages/{language_id}` returns a code language for the code-type submission by ID.
 * `PUT /submissions` processes submission in requestbody.
 * `PUT /submissions/grade` processes grade of a submission in requestbody.
 * `POST /submissions` creates submission from requestbody.
@@ -190,16 +194,16 @@ The TagController deals with [[TaskTags|Classes#Tag]]
 ### Tags
 Tags can be returned, created, edited and deleted:
 * `GET /tags` returns all tags.
-* `GET /tags/pages/{pageSize}/{pageNr} returns a page of all tags`
+* `GET /tags/pages/{pageSize}/{pageNr}` returns a page of all tags.
 * `GET /exercises/{exerciseID}/tags` returns all tags of a task.
+* `GET /modules/{moduleID}/tags` returns tags of a module.
 * `PUT /tags` processes tag in requestbody.
 * `POST /tags` creates tag from requestbody.
 * `POST /exercises/{exerciseID}/{tagID}` adds tag to a task.
-* `Delete /tags/{tagID}` deletes tag with ID.
+* `POST /modules/tags/{moduleID}/{tagID}` adds tag to a module.
+* `DELETE /tags/{tagID}` deletes tag with ID.
 * `DELETE /exercises/{exerciseID}/{tagID}` removes tag from task.
-* `GET modules/{moduleID}/tags` returns tags of a Module
-* `POST modules/tags/{moduleID}/{tagID}` adds tag to a Module
-* `DELETE module/tags/{moduleID}/{tagID}` removes tag from a Module
+* `DELETE /module/tags/{moduleID}/{tagID}` removes tag from a module.
 
 ## UserController
 The UserController deals with [[Users|Classes#AtlasUser]]
