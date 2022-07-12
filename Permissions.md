@@ -88,7 +88,7 @@
 | ---------------------- | ---- | ----- | ------- | ------- | ----- | -------------- | ------------ | -------------- |
 | GET /users             |      |       |         | X       | X     |                |              |                | 
 | GET /users/me          | X    |       |         |         |       |                |              |                | 
-| GET /users/{id}        | X    |       | X       | X       | X     | X              | X            | X              | 
+| GET /users/{id}        | X    | X     | X       | X       | X     | X              | X            | X              | 
 | PUT /users             | X    |       |         |         | X     |                |              |                | 
 | POST /users            | X    | X     | X       | X       | X     | X              | X            | X              | 
 | POST /users/multiple   |      |       |         |         | X     |                |              |                | 
